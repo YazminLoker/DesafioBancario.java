@@ -13,7 +13,7 @@ Este proyecto incluye:
 - Uso de clases y métodos para modelar cuentas y transacciones.  
 - Organización de código en paquetes para mantenerlo limpio y escalable.  
 
-> La estructura está pensada para ser extendida (por ejemplo, agregando tipos de cuentas o persistencia). :contentReference[oaicite:0]{index=0}
+> La estructura está pensada para ser extendida (por ejemplo, agregando tipos de cuentas o persistencia). 
 
 ---
 
